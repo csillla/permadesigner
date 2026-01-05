@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X7 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30mm" height="30mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 3000 3000"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:#D27A00;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0" d="M1407 1815l-130 -86 172 -259 129 86c99,65 199,113 304,153 51,19 105,37 161,55 -11,-205 -68,-489 -199,-753 -156,-316 -419,-599 -835,-662 -34,-6 -67,-9 -100,-12l-155 -9 19 -310 155 9c46,3 88,8 128,14 537,82 871,437 1066,832 190,383 247,808 231,1045 -2,29 -5,54 -8,75l-196 126c-131,-37 -253,-73 -376,-119 -126,-48 -246,-106 -366,-185z"/>
+  <path class="fil0" d="M838 366c-406,390 -538,789 -508,1173 29,383 217,761 458,1107 342,-332 850,-941 50,-2280zm-818 1196c-41,-518 151,-1051 752,-1554l231 35c1133,1754 345,2499 -67,2889 -12,12 -24,23 -62,59l-232 -18c-319,-424 -583,-905 -622,-1411z"/>
+  <polygon class="fil0" points="939,1776 929,1931 619,1910 629,1755 730,269 740,114 1050,134 1040,290 "/>
+ </g>
+</svg>

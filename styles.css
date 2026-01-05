@@ -1,0 +1,448 @@
+@font-face {
+    font-family: Titillium;
+    src: url(extra/TitilliumWeb-Regular.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Titillium;
+    src: url(extra/TitilliumWeb-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Titillium;
+    src: url(extra/TitilliumWeb-Black.ttf);
+    font-weight: 900;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Titillium, Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+nav {
+    position: fixed;
+    min-width: 320px;
+    font-size: 20px;
+    top: 8vh;
+    right: 4vw;
+    color: white;
+    background-color: #88888888;
+    backdrop-filter: blur(10px);
+    z-index: 999;
+}
+
+nav .main {
+    display: flex;
+}
+
+.menuitem {
+    padding: 16px;
+}
+
+.menutext {
+    margin-right: auto;
+}
+
+.menux {
+    /* width: 18px; */
+    width: 24px;
+    fill: white;
+    border-left: 1px solid #ffffff88;
+    text-align: center;
+}
+
+nav .main:hover .menux {
+    background-color: white;
+    color: black;
+    fill: black;
+}
+
+.navListWrapper {
+    height: 0;
+    overflow: hidden;
+}
+
+.navListWrapper.open {
+    height: auto;
+}
+
+nav ul {
+    border-top: 1px solid #ffffff88;
+    box-sizing: border-box;
+    margin: 0;
+    list-style-type: none;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul li {
+    padding-left: 0px;
+    transition: padding .5s ease-in-out;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav ul li:hover {
+    padding-left: 24px;
+    transition: padding .5s ease-in-out;
+}
+
+.home {
+    min-height: 100vh;
+    background-image: url(extra/garden.jpg);
+    background-position: center center;
+    background-size: cover;
+    padding: 8vh 4vw;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.infocard {
+    background-color: #d27a00;
+    font-size: 18px;
+    width: 320px;
+    padding: 16px;
+}
+
+.homeLogo {
+    width: 320px;
+    /* margin-bottom: 16px; */
+}
+
+
+
+.motto {
+    /* width: 50%; */
+    color: white;
+    font-size: 96px;
+    font-weight: 700;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.motto div {
+    /* margin-top: -.4em; */
+    line-height: .975;
+}
+
+.square {
+    margin-top: 24px;
+    width: 36px;
+    height: 36px;
+    background-color: #d27a00;
+}
+
+.content {
+    padding: 10vh 4vw 10vh 12vw;
+    position: relative;
+}
+
+
+.line {
+    position: absolute;
+    top: -8vh;
+    left: calc(4vw + 14px);
+    height: calc(100% + 16vh);
+    width: 8px;
+    background-color: #d27a00;
+}
+
+.line1 {
+    position: absolute;
+    top: 0;
+    left: calc(-8vw + 14px);
+    width: 80px;
+    z-index: 666;
+}
+
+.line2 {
+    position: absolute;
+    top: calc(8vh + 76px);
+    left: calc(-8vw + 14px);
+    width: 72px;
+}
+
+.line3 {
+    position: absolute;
+    top: calc(8vh - 1px);
+    left: calc(4vw - 6px);
+    width: 72px;
+}
+
+.intro {
+    position: relative;
+}
+
+h2 {
+    font-size: 48px;
+    color: #d27a00;
+    font-weight: 700;
+    line-height: .975;
+    margin: 1em 0;
+}
+
+.introWrapper {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 128px;
+}
+
+.photo {
+    width: 25vw;
+    max-width: 360px;
+    height: auto;
+}
+
+.info {
+    font-size: 20px;
+}
+
+.work {
+    padding: 8vh 0;
+    position: relative;
+}
+
+.works {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 56px;
+}
+
+.work h2 {
+    margin: 80px 0;
+}
+
+.card {
+    display: flex;
+    gap: 24px;
+}
+
+.cardPic {
+    height: 120px;
+    width: 120px;
+    /* background-color: #d27a00; */
+    flex-shrink: 0;
+}
+
+h3 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.contact {
+    background-color: rgb(48, 48, 48);
+    padding: 8vh 4vw 8vh 12vw;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px;
+    color: white;
+    position: relative;
+    z-index: -1;
+}
+
+.contact h2 {
+    margin: 0;
+    color: white;
+}
+
+.contactLogo {
+    width: 280px;
+    /* margin-left: auto; */
+    /* align-self: flex-end; */
+}
+
+.contactInfo {
+    margin-right: auto;
+}
+
+.contactInnerWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px;
+}
+
+.navLogo {
+    width: 240px;
+    display: none;
+}
+
+@media (max-width: 1600px) {
+    .works {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .line1, 
+    .line2, 
+    .line3 {
+        width: 60px;
+    }
+
+    .line3 {
+        left: calc(4vw);
+    }
+}
+
+@media (max-width: 1023px) {
+    .works {
+        grid-template-columns: 1fr;
+    }
+
+    .line {
+        width: 6px;
+    }
+
+    .line1, 
+    .line2, 
+    .line3 {
+        width: 40px;
+    }
+
+    .line3 {
+        left: calc(4vw + 4px);
+    }
+
+    .homeLogo {
+        width: 280px;
+    }
+
+    .infocard {
+        width: 280px;
+        padding: 8px;
+    }
+
+    .motto {
+        font-size: 64px;
+    }
+
+    .introWrapper {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* .home {
+        padding-top: calc(8vh + 88px);
+    } */
+
+    .homeLogo {
+        width: 240px;
+    }
+
+    .infocard {
+        width: 240px;
+    }
+
+    .motto {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    nav {
+        width: 100%;
+        /* height: 100%; */
+        top: 0;
+        right: 0;
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    nav {
+        background-color: transparent;
+        backdrop-filter: none;
+        /* pointer-events: none; */
+    }
+
+    #navBase {
+        pointer-events: all;
+        /* background-color: #88888888;
+        backdrop-filter: blur(10px); */
+        position: absolute;
+        top: 8vh;
+        right: 4vw;
+    }
+
+    .menux {
+        background-color: #88888888;
+        backdrop-filter: blur(10px);
+        position: relative;
+        z-index: 1000;
+        border: none;
+    }
+
+    .navListWrapper {
+        width: 100%;
+        height: 0;
+    }
+
+    nav ul {
+        padding: 16vh 8vw 8vh 8vw;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .navListWrapper.open {
+        height: 100vh;
+    }
+
+    #navList {
+        background-color: #50505088;
+        backdrop-filter: blur(10px);
+    }
+
+    .menutext {
+        display: none;
+    }
+
+    .contact, 
+    .content {
+        padding-left: calc(4vw + 56px);
+    }
+
+    .line1, 
+    .line2 {
+        top: -48px;
+        left: -42px;
+    }
+
+    .line2 {
+        top: calc(8vh + 28px);
+    }
+
+    .introWrapper {
+        grid-template-columns: auto;
+    }
+
+    .photo {
+        width: 100%;
+        grid-area: 1 / 1 / 2 / 2;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .contactLogo {
+        width: 210px;
+    }
+
+    .navLogo {
+        display: block;
+        margin-top: auto;
+    }
+}
